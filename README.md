@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**csreddy98/csreddy98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer who loves turning ideas into reality through code. Always exploring new tech and building things that matter.
 
-Here are some ideas to get you started:
+## 🔧 Technologies & Tools
+- Languages: Python, JavaScript, Go, Ruby
+- Frameworks: React, Django, FastAPI, Ruby on Rails
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📫 How to reach me
+- csreddy1998@gmail.com
+
+---
+Thanks for visiting my profile! Feel free to check out my repositories below.
